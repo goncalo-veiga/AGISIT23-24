@@ -1,0 +1,1 @@
+../lab3/bootstrap-mgmt-docker.sh
